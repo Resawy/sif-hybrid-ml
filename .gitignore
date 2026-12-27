@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/SURFACE_CRACK_TRAIN.csv
+data/SURFACE_CRACK_TEST.csv
+compute/models/
+compute/results/*.pkl
+.ipynb_checkpoints/

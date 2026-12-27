@@ -1,0 +1,458 @@
+{
+ "best": {
+  "direct": "MLP",
+  "hybrid": "MLP"
+ },
+ "rows": [
+  {
+   "model": "DT",
+   "variant": "direct",
+   "method": "MDI (train)",
+   "target": "Y",
+   "feature": "a/c",
+   "mean": 0.9637523540106998,
+   "std": NaN,
+   "share": 0.9637523540106998
+  },
+  {
+   "model": "DT",
+   "variant": "direct",
+   "method": "MDI (train)",
+   "target": "Y",
+   "feature": "a/t",
+   "mean": 0.03482198008971335,
+   "std": NaN,
+   "share": 0.03482198008971335
+  },
+  {
+   "model": "DT",
+   "variant": "direct",
+   "method": "MDI (train)",
+   "target": "Y",
+   "feature": "c/b",
+   "mean": 0.0014256658995868007,
+   "std": NaN,
+   "share": 0.0014256658995868007
+  },
+  {
+   "model": "DT",
+   "variant": "hybrid",
+   "method": "MDI (train)",
+   "target": "Y_corr",
+   "feature": "a/c",
+   "mean": 0.3976205167382631,
+   "std": NaN,
+   "share": 0.3976205167382631
+  },
+  {
+   "model": "DT",
+   "variant": "hybrid",
+   "method": "MDI (train)",
+   "target": "Y_corr",
+   "feature": "a/t",
+   "mean": 0.44026653862555043,
+   "std": NaN,
+   "share": 0.44026653862555043
+  },
+  {
+   "model": "DT",
+   "variant": "hybrid",
+   "method": "MDI (train)",
+   "target": "Y_corr",
+   "feature": "c/b",
+   "mean": 0.16211294463618636,
+   "std": NaN,
+   "share": 0.16211294463618636
+  },
+  {
+   "model": "RF",
+   "variant": "direct",
+   "method": "MDI (train)",
+   "target": "Y",
+   "feature": "a/c",
+   "mean": 0.9651840799304054,
+   "std": 0.007348865142959663,
+   "share": 0.9651840799304054
+  },
+  {
+   "model": "RF",
+   "variant": "direct",
+   "method": "MDI (train)",
+   "target": "Y",
+   "feature": "a/t",
+   "mean": 0.02657295357533976,
+   "std": 0.008003322225812418,
+   "share": 0.02657295357533976
+  },
+  {
+   "model": "RF",
+   "variant": "direct",
+   "method": "MDI (train)",
+   "target": "Y",
+   "feature": "c/b",
+   "mean": 0.008242966494254772,
+   "std": 0.00388210422289633,
+   "share": 0.008242966494254772
+  },
+  {
+   "model": "RF",
+   "variant": "direct",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "a/c",
+   "mean": 0.3901307375165375,
+   "std": 0.012933733571570415,
+   "share": 0.8289297162153965
+  },
+  {
+   "model": "RF",
+   "variant": "direct",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "a/t",
+   "mean": 0.07395178390135873,
+   "std": 0.005758644250398487,
+   "share": 0.15712894511516692
+  },
+  {
+   "model": "RF",
+   "variant": "direct",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "c/b",
+   "mean": 0.006561406390287792,
+   "std": 0.003149172525070798,
+   "share": 0.013941338669436662
+  },
+  {
+   "model": "RF",
+   "variant": "hybrid",
+   "method": "MDI (train)",
+   "target": "Y_corr",
+   "feature": "a/c",
+   "mean": 0.3682335757384937,
+   "std": 0.04101238960850193,
+   "share": 0.3682335757384937
+  },
+  {
+   "model": "RF",
+   "variant": "hybrid",
+   "method": "MDI (train)",
+   "target": "Y_corr",
+   "feature": "a/t",
+   "mean": 0.5121287152553211,
+   "std": 0.06673750127978677,
+   "share": 0.5121287152553211
+  },
+  {
+   "model": "RF",
+   "variant": "hybrid",
+   "method": "MDI (train)",
+   "target": "Y_corr",
+   "feature": "c/b",
+   "mean": 0.11963770900618516,
+   "std": 0.03911126753232839,
+   "share": 0.11963770900618516
+  },
+  {
+   "model": "RF",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "a/c",
+   "mean": 0.4171017749385319,
+   "std": 0.013613258836265076,
+   "share": 0.7964027895789533
+  },
+  {
+   "model": "RF",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "a/t",
+   "mean": 0.09854941474412836,
+   "std": 0.005431293536145202,
+   "share": 0.18816757331028705
+  },
+  {
+   "model": "RF",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "c/b",
+   "mean": 0.00808099759288619,
+   "std": 0.0008360037693420096,
+   "share": 0.015429637110759833
+  },
+  {
+   "model": "RF",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y_corr",
+   "feature": "a/c",
+   "mean": 0.017413461929120536,
+   "std": 0.000842885349206997,
+   "share": 0.32906502682247174
+  },
+  {
+   "model": "RF",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y_corr",
+   "feature": "a/t",
+   "mean": 0.026379113541191507,
+   "std": 0.0012053560232498156,
+   "share": 0.4984904058893024
+  },
+  {
+   "model": "RF",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y_corr",
+   "feature": "c/b",
+   "mean": 0.009125421003725227,
+   "std": 0.0006855182328315935,
+   "share": 0.17244456728822602
+  },
+  {
+   "model": "GB",
+   "variant": "direct",
+   "method": "MDI (train)",
+   "target": "Y",
+   "feature": "a/c",
+   "mean": 0.9632958853099046,
+   "std": NaN,
+   "share": 0.9632958853099047
+  },
+  {
+   "model": "GB",
+   "variant": "direct",
+   "method": "MDI (train)",
+   "target": "Y",
+   "feature": "a/t",
+   "mean": 0.03517706017920298,
+   "std": NaN,
+   "share": 0.03517706017920299
+  },
+  {
+   "model": "GB",
+   "variant": "direct",
+   "method": "MDI (train)",
+   "target": "Y",
+   "feature": "c/b",
+   "mean": 0.0015270545108922592,
+   "std": NaN,
+   "share": 0.0015270545108922594
+  },
+  {
+   "model": "GB",
+   "variant": "direct",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "a/c",
+   "mean": 0.40616987390461606,
+   "std": 0.01389169333690034,
+   "share": 0.8154813372542931
+  },
+  {
+   "model": "GB",
+   "variant": "direct",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "a/t",
+   "mean": 0.08896425268933535,
+   "std": 0.005949802225880633,
+   "share": 0.17861661440691975
+  },
+  {
+   "model": "GB",
+   "variant": "direct",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "c/b",
+   "mean": 0.0029396555384278702,
+   "std": 0.0005782824043476335,
+   "share": 0.0059020483387872075
+  },
+  {
+   "model": "GB",
+   "variant": "hybrid",
+   "method": "MDI (train)",
+   "target": "Y_corr",
+   "feature": "a/c",
+   "mean": 0.3936808998627502,
+   "std": NaN,
+   "share": 0.3936808998627502
+  },
+  {
+   "model": "GB",
+   "variant": "hybrid",
+   "method": "MDI (train)",
+   "target": "Y_corr",
+   "feature": "a/t",
+   "mean": 0.4441522765052618,
+   "std": NaN,
+   "share": 0.4441522765052618
+  },
+  {
+   "model": "GB",
+   "variant": "hybrid",
+   "method": "MDI (train)",
+   "target": "Y_corr",
+   "feature": "c/b",
+   "mean": 0.16216682363198806,
+   "std": NaN,
+   "share": 0.16216682363198806
+  },
+  {
+   "model": "GB",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "a/c",
+   "mean": 0.41797133485131027,
+   "std": 0.013601876166135729,
+   "share": 0.7950497856966646
+  },
+  {
+   "model": "GB",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "a/t",
+   "mean": 0.09907119938949648,
+   "std": 0.0054410890749442015,
+   "share": 0.1884496119126237
+  },
+  {
+   "model": "GB",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "c/b",
+   "mean": 0.008674650230932578,
+   "std": 0.0007394612461001387,
+   "share": 0.016500602390711647
+  },
+  {
+   "model": "GB",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y_corr",
+   "feature": "a/c",
+   "mean": 0.017927606240575468,
+   "std": 0.0008229967721945413,
+   "share": 0.3297539312051564
+  },
+  {
+   "model": "GB",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y_corr",
+   "feature": "a/t",
+   "mean": 0.0270826742093161,
+   "std": 0.0012326791655013199,
+   "share": 0.4981489535316688
+  },
+  {
+   "model": "GB",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y_corr",
+   "feature": "c/b",
+   "mean": 0.00935633824379675,
+   "std": 0.0006936259992632368,
+   "share": 0.17209711526317475
+  },
+  {
+   "model": "MLP",
+   "variant": "direct",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "a/c",
+   "mean": 0.4201127527027416,
+   "std": 0.013469285276039467,
+   "share": 0.7878982531928383
+  },
+  {
+   "model": "MLP",
+   "variant": "direct",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "a/t",
+   "mean": 0.10118028652174768,
+   "std": 0.005231090235793016,
+   "share": 0.18975803637278074
+  },
+  {
+   "model": "MLP",
+   "variant": "direct",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "c/b",
+   "mean": 0.01191381965646174,
+   "std": 0.0006335309144646281,
+   "share": 0.022343710434380843
+  },
+  {
+   "model": "MLP",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "a/c",
+   "mean": 0.4207491996606514,
+   "std": 0.013447067358257497,
+   "share": 0.7867195312295205
+  },
+  {
+   "model": "MLP",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "a/t",
+   "mean": 0.10217243739871251,
+   "std": 0.0052464531989013675,
+   "share": 0.19104267368713407
+  },
+  {
+   "model": "MLP",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y",
+   "feature": "c/b",
+   "mean": 0.011893100542339852,
+   "std": 0.0005606777658646589,
+   "share": 0.022237795083345446
+  },
+  {
+   "model": "MLP",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y_corr",
+   "feature": "a/c",
+   "mean": 0.021889727448604648,
+   "std": 0.0008609827596788712,
+   "share": 0.32538215684300315
+  },
+  {
+   "model": "MLP",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y_corr",
+   "feature": "a/t",
+   "mean": 0.03148385813954834,
+   "std": 0.001274136726378104,
+   "share": 0.46799512196934173
+  },
+  {
+   "model": "MLP",
+   "variant": "hybrid",
+   "method": "permutation (test)",
+   "target": "Y_corr",
+   "feature": "c/b",
+   "mean": 0.013900316770194338,
+   "std": 0.0008621263940044999,
+   "share": 0.2066227211876552
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+A DT direct {'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2} 0.02645 4s
+A DT hybrid {'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2} 0.0061 2s
+A RF direct {'max_depth': None, 'max_features': 0.34, 'min_samples_leaf': 1} 0.02484 108s
+A RF hybrid {'max_depth': None, 'max_features': 0.34, 'min_samples_leaf': 1} 0.006 115s
+A GB direct {'learning_rate': 0.03, 'max_depth': 5, 'n_estimators': 1500, 'subsample': 1.0} 0.02608 265s
+A GB hybrid {'learning_rate': 0.1, 'max_depth': 6, 'n_estimators': 500, 'subsample': 0.8} 0.00593 256s
+A MLP direct {'mlp__hidden_layer_sizes': (64, 64, 64), 'mlp__alpha': 0.0001, 'mlp__activation': 'tanh'} 0.00349 716s
+A MLP hybrid {'mlp__hidden_layer_sizes': (128, 128), 'mlp__alpha': 0.001, 'mlp__activation': 'relu'} 0.00303 404s
+C DT direct {'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2} 0.01771 3s
+C DT hybrid {'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2} 0.00387 2s
+C RF direct {'max_depth': 20, 'max_features': 0.34, 'min_samples_leaf': 1} 0.01789 101s
+C RF hybrid {'max_depth': 20, 'max_features': 0.34, 'min_samples_leaf': 1} 0.00372 98s
+C GB direct {'learning_rate': 0.03, 'max_depth': 6, 'n_estimators': 1500, 'subsample': 0.8} 0.01769 240s
+C GB hybrid {'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 1500, 'subsample': 0.8} 0.00371 245s
+C MLP direct {'mlp__hidden_layer_sizes': (128, 128), 'mlp__alpha': 0.001, 'mlp__activation': 'relu'} 0.00299 566s
+C MLP hybrid {'mlp__hidden_layer_sizes': (128, 128), 'mlp__alpha': 0.001, 'mlp__activation': 'relu'} 0.00223 340s

@@ -1,0 +1,10 @@
+direct {'iter': 3000, 'train_RMSE': np.float64(0.002084668183082679), 'val_RMSE': np.float64(0.0032723567896934796)}
+hybrid {'iter': 3000, 'train_RMSE': np.float64(0.0014396312850476613), 'val_RMSE': np.float64(0.0026468983818090305)}
+DT direct done
+DT hybrid done
+RF direct done
+RF hybrid done
+GB direct done
+GB hybrid done
+MLP direct done
+MLP hybrid done

@@ -1,0 +1,23 @@
+   variant  frac  MRE_mean  MRE_std  MaxRE_mean  member_MRE_mean  member_MRE_seed_std
+24  direct  0.02     0.628    0.240       8.749            0.908                0.292
+25  direct  0.05     0.394    0.101       5.459            0.488                0.089
+26  direct  0.10     0.266    0.052       3.541            0.358                0.067
+27  direct  0.20     0.207    0.018       1.994            0.299                0.044
+28  direct  0.50     0.183    0.027       1.921            0.282                0.053
+29  direct  1.00     0.187      NaN       1.796            0.293                0.031
+30  hybrid  0.02     0.503    0.123       5.374            0.546                0.054
+31  hybrid  0.05     0.276    0.046       3.577            0.334                0.063
+32  hybrid  0.10     0.169    0.024       2.106            0.232                0.036
+33  hybrid  0.20     0.134    0.015       1.604            0.213                0.033
+34  hybrid  0.50     0.126    0.020       1.105            0.219                0.032
+35  hybrid  1.00     0.158      NaN       1.337            0.254                0.089
+scenario       test a/c=2.025  test c/b=0.45  train a/c<=1.5 -> a/c>1.5  train a/t<=0.6 -> a/t>0.6  train c/b<=0.2 -> c/b>0.2
+model variant                                                                                                                
+MLP   direct            0.248          0.315                      1.009                      1.543                      1.090
+      hybrid            0.159          0.563                      0.217                      1.129                      2.994
+NR    NR                1.463          7.060                      1.162                      4.456                      3.181
+scenario       test a/c=2.025  test c/b=0.45  train a/c<=1.5 -> a/c>1.5  train a/t<=0.6 -> a/t>0.6  train c/b<=0.2 -> c/b>0.2
+model variant                                                                                                                
+MLP   direct             1.08           0.67                       4.74                       7.30                       7.83
+      hybrid             1.11           1.34                       1.39                      12.38                      21.48
+NR    NR                 6.97          17.89                       9.40                      18.02                      18.02

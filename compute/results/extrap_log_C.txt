@@ -1,0 +1,22 @@
+scenario       test a/c=2.025  test c/b=0.45  train a/c<=1.5 -> a/c>1.5  train a/t<=0.6 -> a/t>0.6  train c/b<=0.2 -> c/b>0.2
+model variant                                                                                                                
+DT    direct            1.200          3.257                      5.218                      6.159                      3.934
+      hybrid            0.396          0.775                      0.473                      0.918                      1.305
+GB    direct            1.061          3.343                      5.217                      6.196                      3.931
+      hybrid            0.373          0.751                      0.473                      0.911                      1.280
+MLP   direct            0.348          1.096                      0.346                      2.486                      4.987
+      hybrid            0.211          0.544                      1.135                      0.546                      3.544
+NR    NR                2.000          3.223                      2.287                      1.955                      2.969
+RF    direct            1.213          3.238                      5.460                      6.377                      4.005
+      hybrid            0.357          0.644                      0.484                      0.883                      1.284
+scenario       test a/c=2.025  test c/b=0.45  train a/c<=1.5 -> a/c>1.5  train a/t<=0.6 -> a/t>0.6  train c/b<=0.2 -> c/b>0.2
+model variant                                                                                                                
+DT    direct             4.36           7.65                      13.64                      29.75                      11.07
+      hybrid             1.01           3.01                       1.75                       7.25                       6.29
+GB    direct             2.86           7.63                      13.64                      29.74                      11.05
+      hybrid             0.82           2.35                       1.72                       6.71                       3.85
+MLP   direct             1.07           2.74                       1.75                      33.52                      37.11
+      hybrid             1.05           2.00                       6.26                      20.09                      18.19
+NR    NR                 4.62           6.41                       5.55                       6.41                       6.41
+RF    direct             2.99           8.43                      13.63                      29.99                      14.82
+      hybrid             0.85           1.93                       1.74                       4.87                       3.87

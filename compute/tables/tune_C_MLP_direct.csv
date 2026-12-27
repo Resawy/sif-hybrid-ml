@@ -1,0 +1,17 @@
+params,mean_test_score,std_test_score,rank_test_score
+"{'mlp__hidden_layer_sizes': (128, 128, 128), 'mlp__alpha': 0.001, 'mlp__activation': 'tanh'}",-0.0047126266930087955,0.001981103783228146,15
+"{'mlp__hidden_layer_sizes': (64, 64), 'mlp__alpha': 0.001, 'mlp__activation': 'tanh'}",-0.004125092178488693,0.0013035605643395396,8
+"{'mlp__hidden_layer_sizes': (32, 32), 'mlp__alpha': 0.001, 'mlp__activation': 'tanh'}",-0.004389969150936043,0.00202230852820472,11
+"{'mlp__hidden_layer_sizes': (64, 64), 'mlp__alpha': 1e-05, 'mlp__activation': 'relu'}",-0.0037920617897071913,0.002005220818798933,3
+"{'mlp__hidden_layer_sizes': (128, 128, 128), 'mlp__alpha': 1e-06, 'mlp__activation': 'tanh'}",-0.004612894586672405,0.0016748201338133203,14
+"{'mlp__hidden_layer_sizes': (128, 128), 'mlp__alpha': 0.0001, 'mlp__activation': 'tanh'}",-0.005375897987867103,0.0021255703544039565,16
+"{'mlp__hidden_layer_sizes': (128, 128), 'mlp__alpha': 0.001, 'mlp__activation': 'relu'}",-0.0029864675698745803,0.0015614352013975522,1
+"{'mlp__hidden_layer_sizes': (128, 128), 'mlp__alpha': 1e-05, 'mlp__activation': 'relu'}",-0.0037476161356387685,0.002336753721581732,2
+"{'mlp__hidden_layer_sizes': (128, 128, 128), 'mlp__alpha': 0.001, 'mlp__activation': 'relu'}",-0.00411700765783753,0.0035867544385558186,7
+"{'mlp__hidden_layer_sizes': (64, 64), 'mlp__alpha': 1e-05, 'mlp__activation': 'tanh'}",-0.004489230477688084,0.0018240219701171907,13
+"{'mlp__hidden_layer_sizes': (32, 32), 'mlp__alpha': 1e-05, 'mlp__activation': 'relu'}",-0.0044415049603117925,0.0023286239363883056,12
+"{'mlp__hidden_layer_sizes': (128, 128, 128), 'mlp__alpha': 1e-05, 'mlp__activation': 'tanh'}",-0.004324832209023632,0.0018344919792166686,10
+"{'mlp__hidden_layer_sizes': (64, 64, 64), 'mlp__alpha': 0.0001, 'mlp__activation': 'tanh'}",-0.0042266781579481435,0.002129359544022058,9
+"{'mlp__hidden_layer_sizes': (64, 64), 'mlp__alpha': 0.0001, 'mlp__activation': 'relu'}",-0.003922495575848606,0.0017014413377729346,6
+"{'mlp__hidden_layer_sizes': (128, 128, 128), 'mlp__alpha': 0.0001, 'mlp__activation': 'relu'}",-0.003815919760180405,0.002585134335038311,4
+"{'mlp__hidden_layer_sizes': (64, 64, 64), 'mlp__alpha': 1e-05, 'mlp__activation': 'tanh'}",-0.0038347327229176172,0.0011370777393872285,5

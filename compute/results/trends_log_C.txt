@@ -1,0 +1,22 @@
+                           slice kind   model  n_nodes     MRE   MaxRE    RMSE  fem_trend  fem_monotonic  share_reverse_intervals  max_reverse_step  max_drawdown_pct  model_node_trend_ok
+0   Y(a/t): a/c=0.225, c/b=0.175  a/t      NR        7  2.2248  3.1780  0.0190          1           True                   0.0000            0.0000            0.0000                 True
+1   Y(a/t): a/c=0.225, c/b=0.175  a/t  direct        7  0.2053  0.4285  0.0019          1           True                   0.0000            0.0000            0.0000                 True
+2   Y(a/t): a/c=0.225, c/b=0.175  a/t  hybrid        7  0.2129  0.6677  0.0030          1           True                   0.0000            0.0000            0.0000                 True
+3   Y(a/t): a/c=0.625, c/b=0.275  a/t      NR        7  1.4410  1.9963  0.0145          1           True                   0.0000            0.0000            0.0000                 True
+4   Y(a/t): a/c=0.625, c/b=0.275  a/t  direct        7  0.0969  0.1761  0.0010          1           True                   0.0000            0.0000            0.0000                 True
+5   Y(a/t): a/c=0.625, c/b=0.275  a/t  hybrid        7  0.1600  0.2390  0.0014          1           True                   0.0000            0.0000            0.0000                 True
+6   Y(a/t): a/c=1.225, c/b=0.375  a/t      NR        7  4.3732  4.9475  0.0369          1           True                   0.0000            0.0000            0.0000                 True
+7   Y(a/t): a/c=1.225, c/b=0.375  a/t  direct        7  0.1165  0.1938  0.0012          1           True                   0.0000            0.0000            0.0000                 True
+8   Y(a/t): a/c=1.225, c/b=0.375  a/t  hybrid        7  0.0872  0.2636  0.0009          1           True                   0.0000            0.0000            0.0000                 True
+9   Y(a/t): a/c=1.815, c/b=0.175  a/t      NR        7  1.6319  1.9612  0.0119          1           True                   0.0000            0.0000            0.0000                 True
+10  Y(a/t): a/c=1.815, c/b=0.175  a/t  direct        7  0.1894  0.4037  0.0017          1           True                   0.0000            0.0000            0.0029                 True
+11  Y(a/t): a/c=1.815, c/b=0.175  a/t  hybrid        7  0.0594  0.0962  0.0005          1           True                   0.0000            0.0000            0.0000                 True
+12  Y(a/c): a/t=0.225, c/b=0.275  a/c      NR       10  2.3428  3.2540  0.0181          1          False                   0.6784            0.0008           13.8120                False
+13  Y(a/c): a/t=0.225, c/b=0.275  a/c  direct       10  0.2423  0.4962  0.0021          1          False                   0.6030            0.0013           13.6297                False
+14  Y(a/c): a/t=0.225, c/b=0.275  a/c  hybrid       10  0.1369  0.4788  0.0013          1          False                   0.6332            0.0010           13.3007                False
+15  Y(a/c): a/t=0.525, c/b=0.275  a/c      NR       10  2.5912  3.5362  0.0214         -1          False                   0.1658            0.0036            7.4903                False
+16  Y(a/c): a/t=0.525, c/b=0.275  a/c  direct       10  0.1615  0.3018  0.0015         -1          False                   0.1709            0.0069           13.3381                False
+17  Y(a/c): a/t=0.525, c/b=0.275  a/c  hybrid       10  0.1090  0.3694  0.0013         -1          False                   0.1809            0.0091           13.2510                False
+18  Y(a/c): a/t=0.825, c/b=0.275  a/c      NR       10  1.5757  3.5019  0.0186         -1           True                   0.0000            0.0000            0.0000                 True
+19  Y(a/c): a/t=0.825, c/b=0.275  a/c  direct       10  0.1111  0.2879  0.0013         -1           True                   0.0402            0.0023            1.2387                 True
+20  Y(a/c): a/t=0.825, c/b=0.275  a/c  hybrid       10  0.1452  0.5045  0.0021         -1           True                   0.0352            0.0079            1.3981                 True

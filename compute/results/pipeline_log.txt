@@ -1,0 +1,13 @@
+eval A done
+eval C done
+curves A done
+curves C done
+dataeff A done
+dataeff C done
+extrap A done
+extrap C done
+importance A done
+importance C done
+trends A done
+trends C done
+PIPELINE_DONE

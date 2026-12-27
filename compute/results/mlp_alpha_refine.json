@@ -1,0 +1,74 @@
+[
+ {
+  "point": "A",
+  "variant": "direct",
+  "alpha": 0.0001,
+  "groupedCV_RMSE": 0.003491241550726578
+ },
+ {
+  "point": "A",
+  "variant": "direct",
+  "alpha": 0.0002,
+  "groupedCV_RMSE": 0.003748952790016914
+ },
+ {
+  "point": "A",
+  "variant": "direct",
+  "alpha": 0.0005,
+  "groupedCV_RMSE": 0.0035952429865845127
+ },
+ {
+  "point": "A",
+  "variant": "hybrid",
+  "alpha": 0.001,
+  "groupedCV_RMSE": 0.0030262675610087187
+ },
+ {
+  "point": "A",
+  "variant": "hybrid",
+  "alpha": 0.002,
+  "groupedCV_RMSE": 0.002338440753390237
+ },
+ {
+  "point": "A",
+  "variant": "hybrid",
+  "alpha": 0.005,
+  "groupedCV_RMSE": 0.002942507134068044
+ },
+ {
+  "point": "C",
+  "variant": "direct",
+  "alpha": 0.001,
+  "groupedCV_RMSE": 0.0029864675698745803
+ },
+ {
+  "point": "C",
+  "variant": "direct",
+  "alpha": 0.002,
+  "groupedCV_RMSE": 0.003931504117845692
+ },
+ {
+  "point": "C",
+  "variant": "direct",
+  "alpha": 0.005,
+  "groupedCV_RMSE": 0.003340570344226344
+ },
+ {
+  "point": "C",
+  "variant": "hybrid",
+  "alpha": 0.001,
+  "groupedCV_RMSE": 0.0022281403815954254
+ },
+ {
+  "point": "C",
+  "variant": "hybrid",
+  "alpha": 0.002,
+  "groupedCV_RMSE": 0.002100027004811757
+ },
+ {
+  "point": "C",
+  "variant": "hybrid",
+  "alpha": 0.005,
+  "groupedCV_RMSE": 0.002528066725240351
+ }
+]

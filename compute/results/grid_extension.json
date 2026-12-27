@@ -1,0 +1,68 @@
+[
+ {
+  "point": "A",
+  "model": "MLP",
+  "variant": "hybrid",
+  "param": "mlp__alpha",
+  "chosen": 0.001,
+  "extended": 0.01,
+  "groupedCV_RMSE_chosen": 0.0030262675610087187,
+  "groupedCV_RMSE_extended": 0.0031343397365711763,
+  "rel_change_pct": 3.5711374947440255
+ },
+ {
+  "point": "A",
+  "model": "GB",
+  "variant": "direct",
+  "param": "n_estimators",
+  "chosen": 1500.0,
+  "extended": 3000.0,
+  "groupedCV_RMSE_chosen": 0.026080784230427,
+  "groupedCV_RMSE_extended": 0.026078685094384352,
+  "rel_change_pct": -0.008048592496689988
+ },
+ {
+  "point": "C",
+  "model": "MLP",
+  "variant": "direct",
+  "param": "mlp__alpha",
+  "chosen": 0.001,
+  "extended": 0.01,
+  "groupedCV_RMSE_chosen": 0.0029864675698745803,
+  "groupedCV_RMSE_extended": 0.00316932631122221,
+  "rel_change_pct": 6.122910665167858
+ },
+ {
+  "point": "C",
+  "model": "MLP",
+  "variant": "hybrid",
+  "param": "mlp__alpha",
+  "chosen": 0.001,
+  "extended": 0.01,
+  "groupedCV_RMSE_chosen": 0.0022281403815954254,
+  "groupedCV_RMSE_extended": 0.002930002524054372,
+  "rel_change_pct": 31.499906749878527
+ },
+ {
+  "point": "C",
+  "model": "GB",
+  "variant": "direct",
+  "param": "n_estimators",
+  "chosen": 1500.0,
+  "extended": 3000.0,
+  "groupedCV_RMSE_chosen": 0.017693465955847292,
+  "groupedCV_RMSE_extended": 0.017693333802583623,
+  "rel_change_pct": -0.0007469043317942514
+ },
+ {
+  "point": "C",
+  "model": "GB",
+  "variant": "hybrid",
+  "param": "n_estimators",
+  "chosen": 1500.0,
+  "extended": 3000.0,
+  "groupedCV_RMSE_chosen": 0.003712199662016006,
+  "groupedCV_RMSE_extended": 0.0037075075885604674,
+  "rel_change_pct": -0.1263960423128374
+ }
+]

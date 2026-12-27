@@ -1,0 +1,17 @@
+CV 2098s
+direct grouped {'RMSE': np.float64(0.00196), 'MRE': np.float64(0.15308), 'MaxRE': np.float64(1.07509)} test {'R2': np.float64(0.99946), 'MAE': 0.00177, 'RMSE': 0.00293, 'MRE': 0.21187, 'MaxRE': 2.19456} members {'MRE': (np.float64(0.3772), np.float64(0.0419)), 'MaxRE': (np.float64(2.474), np.float64(0.2859))}
+hybrid grouped {'RMSE': np.float64(0.00152), 'MRE': np.float64(0.10984), 'MaxRE': np.float64(0.96333)} test {'R2': np.float64(0.99981), 'MAE': 0.00117, 'RMSE': 0.00172, 'MRE': 0.13648, 'MaxRE': 0.71082} members {'MRE': (np.float64(0.2335), np.float64(0.0731)), 'MaxRE': (np.float64(1.6607), np.float64(0.5658))}
+gcv_RMSE_diff_direct_minus_hybrid_mean                                          0.000442
+gcv_RMSE_hybrid_better_folds                                                       25/30
+gcv_RMSE_p_nadeau_bengio                                                        0.440441
+gcv_RMSE_p_wilcoxon                                                             0.005383
+gcv_MRE_diff_direct_minus_hybrid_mean                                           0.043243
+gcv_MRE_hybrid_better_folds                                                        27/30
+gcv_MRE_p_nadeau_bengio                                                          0.28703
+gcv_MRE_p_wilcoxon                                                              0.000039
+test_RMSE_diff_direct_minus_hybrid                                              0.001207
+test_RMSE_diff_CI95                       [0.0007326312888939688, 0.0017064420813139155]
+test_MRE_diff_direct_minus_hybrid                                               0.075394
+test_MRE_diff_CI95                            [0.05379111684283854, 0.09919051909465995]
+test_wilcoxon_abs_err_p                                                              0.0
+{'direct': 'MLP', 'hybrid': 'MLP'}

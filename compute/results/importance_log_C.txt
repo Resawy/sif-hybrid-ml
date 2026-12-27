@@ -1,0 +1,34 @@
+feature                                    a/c    a/t    c/b
+model variant method             target                     
+DT    direct  MDI (train)        Y       0.505  0.445  0.050
+      hybrid  MDI (train)        Y_corr  0.525  0.164  0.311
+GB    direct  MDI (train)        Y       0.505  0.445  0.050
+              permutation (test) Y       0.424  0.499  0.077
+      hybrid  MDI (train)        Y_corr  0.544  0.151  0.305
+              permutation (test) Y       0.417  0.481  0.102
+                                 Y_corr  0.557  0.207  0.236
+MLP   direct  permutation (test) Y       0.416  0.476  0.107
+      hybrid  permutation (test) Y       0.415  0.475  0.110
+                                 Y_corr  0.473  0.260  0.268
+RF    direct  MDI (train)        Y       0.458  0.486  0.056
+              permutation (test) Y       0.425  0.498  0.078
+      hybrid  MDI (train)        Y_corr  0.599  0.101  0.300
+              permutation (test) Y       0.416  0.480  0.104
+                                 Y_corr  0.545  0.213  0.242
+feature                                      a/c      a/t      c/b
+model variant method             target                           
+DT    direct  MDI (train)        Y       0.50511  0.44480  0.05009
+      hybrid  MDI (train)        Y_corr  0.52535  0.16377  0.31088
+GB    direct  MDI (train)        Y       0.50476  0.44494  0.05029
+              permutation (test) Y       0.10814  0.12707  0.01960
+      hybrid  MDI (train)        Y_corr  0.54389  0.15118  0.30493
+              permutation (test) Y       0.12009  0.13858  0.02928
+                                 Y_corr  0.01911  0.00710  0.00810
+MLP   direct  permutation (test) Y       0.12522  0.14318  0.03231
+      hybrid  permutation (test) Y       0.12638  0.14475  0.03359
+                                 Y_corr  0.02151  0.01182  0.01218
+RF    direct  MDI (train)        Y       0.45807  0.48554  0.05639
+              permutation (test) Y       0.10508  0.12322  0.01919
+      hybrid  MDI (train)        Y_corr  0.59894  0.10106  0.30000
+              permutation (test) Y       0.12123  0.13983  0.03015
+                                 Y_corr  0.01932  0.00756  0.00857

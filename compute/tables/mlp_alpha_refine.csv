@@ -1,0 +1,13 @@
+point,variant,alpha,groupedCV_RMSE
+A,direct,0.0001,0.00349124
+A,direct,0.0002,0.00374895
+A,direct,0.0005,0.00359524
+A,hybrid,0.001,0.00302627
+A,hybrid,0.002,0.00233844
+A,hybrid,0.005,0.00294251
+C,direct,0.001,0.00298647
+C,direct,0.002,0.0039315
+C,direct,0.005,0.00334057
+C,hybrid,0.001,0.00222814
+C,hybrid,0.002,0.00210003
+C,hybrid,0.005,0.00252807

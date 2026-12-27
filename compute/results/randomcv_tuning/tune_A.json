@@ -1,0 +1,99 @@
+{
+ "DT|direct": {
+  "best_params": {
+   "max_depth": 12,
+   "min_samples_leaf": 1,
+   "min_samples_split": 2
+  },
+  "best_cv_rmse": 0.007036904493072748,
+  "best_cv_rmse_std": 0.0016791324607415379,
+  "n_candidates": 72,
+  "time_s": 2.732459306716919
+ },
+ "DT|hybrid": {
+  "best_params": {
+   "max_depth": null,
+   "min_samples_leaf": 1,
+   "min_samples_split": 2
+  },
+  "best_cv_rmse": 0.00333024615711392,
+  "best_cv_rmse_std": 0.000838581382533221,
+  "n_candidates": 72,
+  "time_s": 1.2868413925170898
+ },
+ "RF|direct": {
+  "best_params": {
+   "max_depth": 12,
+   "max_features": 1.0,
+   "min_samples_leaf": 1
+  },
+  "best_cv_rmse": 0.005149645197993206,
+  "best_cv_rmse_std": 0.0014761719948442485,
+  "n_candidates": 27,
+  "time_s": 52.139649868011475
+ },
+ "RF|hybrid": {
+  "best_params": {
+   "max_depth": 20,
+   "max_features": 0.67,
+   "min_samples_leaf": 1
+  },
+  "best_cv_rmse": 0.0021591409581751715,
+  "best_cv_rmse_std": 0.0005028911312057177,
+  "n_candidates": 27,
+  "time_s": 57.22636699676514
+ },
+ "GB|direct": {
+  "best_params": {
+   "learning_rate": 0.1,
+   "max_depth": 5,
+   "n_estimators": 1500,
+   "subsample": 1.0
+  },
+  "best_cv_rmse": 0.0009430267022966706,
+  "best_cv_rmse_std": 0.00021212172954083628,
+  "n_candidates": 32,
+  "time_s": 132.14773035049438
+ },
+ "GB|hybrid": {
+  "best_params": {
+   "learning_rate": 0.1,
+   "max_depth": 4,
+   "n_estimators": 1500,
+   "subsample": 0.8
+  },
+  "best_cv_rmse": 0.0006885480299221855,
+  "best_cv_rmse_std": 0.00020216973420110433,
+  "n_candidates": 32,
+  "time_s": 133.29526710510254
+ },
+ "MLP|direct": {
+  "best_params": {
+   "mlp__hidden_layer_sizes": [
+    64,
+    64,
+    64
+   ],
+   "mlp__alpha": 1e-05,
+   "mlp__activation": "tanh"
+  },
+  "best_cv_rmse": 0.0021633960084842404,
+  "best_cv_rmse_std": 0.00040915149693203807,
+  "n_candidates": 16,
+  "time_s": 335.3529164791107
+ },
+ "MLP|hybrid": {
+  "best_params": {
+   "mlp__hidden_layer_sizes": [
+    128,
+    128
+   ],
+   "mlp__alpha": 0.001,
+   "mlp__activation": "relu"
+  },
+  "best_cv_rmse": 0.0016224521029788326,
+  "best_cv_rmse_std": 0.00038529032381088077,
+  "n_candidates": 16,
+  "time_s": 228.237708568573
+ }
+}
